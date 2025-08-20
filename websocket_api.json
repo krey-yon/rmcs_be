@@ -1,0 +1,65 @@
+
+[
+  {
+    "type": "create",
+    "description": "Creates a new room.",
+    "payload": {
+      "name": {
+        "type": "string",
+        "description": "The username of the room creator."
+      }
+    }
+  },
+  {
+    "type": "join",
+    "description": "Joins an existing room.",
+    "payload": {
+      "username": {
+        "type": "string",
+        "description": "The username of the user joining the room."
+      },
+      "roomId": {
+        "type": "string",
+        "description": "The ID of the room to join."
+      }
+    }
+  },
+  {
+    "type": "leaderboard",
+    "description": "Fetches the leaderboard for the current room."
+  },
+  {
+    "type": "game:start",
+    "description": "Starts a new game.",
+    "payload": {
+      "totalRounds": {
+        "type": "number",
+        "description": "The total number of rounds to play."
+      }
+    }
+  },
+  {
+    "type": "game:kingAnnounce",
+    "description": "The king announces a message.",
+    "payload": {
+      "message": {
+        "type": "string",
+        "description": "The message from the king."
+      }
+    }
+  },
+  {
+    "type": "game:ministerReveal",
+    "description": "The minister reveals themselves."
+  },
+  {
+    "type": "game:ministerGuess",
+    "description": "The minister guesses the identity of another player.",
+    "payload": {
+      "guessedId": {
+        "type": "string",
+        "description": "The ID of the player the minister is guessing."
+      }
+    }
+  }
+]
